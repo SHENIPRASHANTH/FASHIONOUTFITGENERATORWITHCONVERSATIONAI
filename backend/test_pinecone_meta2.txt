@@ -1,0 +1,16 @@
+Matches for men+topwear: 5
+ID: 18186
+Metadata: {'article_type': 'tshirts', 'brand_name': 'adidas', 'color': 'black', 'gender': 'men', 'master_category': 'apparel', 'product_display_name': 'adidas men black polo t-shirt', 'season': 'summer', 'sub_category': 'topwear', 'usage': 'casual'}
+----------------------------------------
+ID: 18187
+Metadata: {'article_type': 'tshirts', 'brand_name': 'adidas', 'color': 'black', 'gender': 'men', 'master_category': 'apparel', 'product_display_name': 'adidas men peace black t-shirt', 'season': 'summer', 'sub_category': 'topwear', 'usage': 'casual'}
+----------------------------------------
+ID: 18188
+Metadata: {'article_type': 'tshirts', 'brand_name': 'adidas', 'color': 'white', 'gender': 'men', 'master_category': 'apparel', 'product_display_name': 'adidas men comic white t-shirt', 'season': 'summer', 'sub_category': 'topwear', 'usage': 'casual'}
+----------------------------------------
+ID: 18189
+Metadata: {'article_type': 'tshirts', 'brand_name': 'adidas', 'color': 'white', 'gender': 'men', 'master_category': 'apparel', 'product_display_name': 'adidas men fly white t-shirt', 'season': 'summer', 'sub_category': 'topwear', 'usage': 'casual'}
+----------------------------------------
+ID: 17867
+Metadata: {'article_type': 'tshirts', 'brand_name': 'tantra', 'color': 'beige', 'gender': 'men', 'master_category': 'apparel', 'product_display_name': "tantra men's ebo beige t-shirt", 'season': 'summer', 'sub_category': 'topwear', 'usage': 'casual'}
+----------------------------------------

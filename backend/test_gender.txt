@@ -1,0 +1,4 @@
+Men caps: 0
+men lower: 5
+Women caps: 0
+women lower: 5

@@ -1,0 +1,15 @@
+ID: 35355
+Metadata: {'article_type': 'sports_shoes', 'brand_name': 'adidas', 'color': 'white', 'gender': 'men', 'master_category': 'footwear', 'product_display_name': 'adidas men check can white shoe', 'season': 'summer', 'sub_category': 'shoes', 'usage': 'sports'}
+----------------------------------------
+ID: 35440
+Metadata: {'article_type': 'flip_flops', 'brand_name': 'nike', 'color': 'black', 'gender': 'men', 'master_category': 'footwear', 'product_display_name': "nike men's chroma thong white red flip flop", 'season': 'summer', 'sub_category': 'flip_flops', 'usage': 'casual'}
+----------------------------------------
+ID: 35516
+Metadata: {'article_type': 'sports_shoes', 'brand_name': 'adidas', 'color': 'white', 'gender': 'men', 'master_category': 'footwear', 'product_display_name': "adidas men's stride white shoe", 'season': 'summer', 'sub_category': 'shoes', 'usage': 'sports'}
+----------------------------------------
+ID: 35756
+Metadata: {'article_type': 'watches', 'brand_name': 'fastrack', 'color': 'red', 'gender': 'men', 'master_category': 'accessories', 'product_display_name': 'fastrack men red and black dial watch', 'season': 'winter', 'sub_category': 'watches', 'usage': 'casual'}
+----------------------------------------
+ID: 35293
+Metadata: {'article_type': 'sports_shoes', 'brand_name': 'reebok', 'color': 'white', 'gender': 'men', 'master_category': 'footwear', 'product_display_name': 'reebok men empire run white shoe', 'season': 'summer', 'sub_category': 'shoes', 'usage': 'sports'}
+----------------------------------------
